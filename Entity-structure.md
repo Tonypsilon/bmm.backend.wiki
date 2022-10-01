@@ -100,13 +100,13 @@ Game --|> Match
 Game --|> Participant
 ```
 
-The root entity of this application is the season. It is a container for all other entities that hold information relevant to a season. Other master-data style entities are Club and ParticipationEligibility, those are imported and not created within the business logic of this application.
+The root entity of this application is the _Season_. It is a container for all other entities that hold information relevant to a _Season_. Other master-data style entities are _Club_ and _ParticipationEligibility_, those are imported and not created within the business logic of this application.
 
 ## Season creation
-When a new season is created, then at first, a new Season entity is created and it is in Registration stage. Clubs are already there and don't change often. 
+When a new _Season_ is created, then at first, a new _Season_ entity is created, starting in the Registration stage. _Clubs_ are already there and don't change often. 
 
 ### Registration stage
-ParticipationEligibilites are imported from the DWZ database of the chess federation. Now, clubs may form playing communities for a season. When a single club or a community of clubs wants to take part at a season, respective Organization entities are created. Afterwards, Teams can be created for Organizations and Participants are created when adding eligible players to teams. Also, team captains are added now for teams.
+_ParticipationEligibilites_ are imported from the DWZ database of the chess federation at the beginning of the registration phase. Now, _Clubs_ may form playing communities (mapped with the _Organization_ and _OrganizationMember_ entities) for a _Season_. When a single _Club_ or a community of _Clubs_ wants participate in a _Season_, respective _Organization_ entities are created. Afterwards, _Teams_ can be created for _Organizations_ and _Participants_ are created when adding eligible players (a.k.a. _ParticipationEligibilities_) to _Teams_. Also, _TeamCaptains_ are added now for teams.
 
 ### Preparation stage
-Once the registration deadline arrives, the season is moved to stage Preparation by the SeasonAdmin. Now, the SeaonAdmin has an overview of the number of teams that applied for the season. Divisions are created now and the Teams are allocated to these Divisions. With this information, additionally given the dates of the rounds, Matchdays are generated as well as their matches (either via "standard" pairing table or with "first round moved as last round"). 
+Once the registration deadline arrives, the season is moved to stage Preparation by the SeasonAdmin. Now, the SeaonAdmin has an overview of the number of teams that applied for the season. Divisions are created in this stage and the Teams are allocated to them. With this information, additionally given the dates of the rounds, Matchdays are generated as well as their matches (either via "standard" pairing table or with "first round moved as last round"). 
