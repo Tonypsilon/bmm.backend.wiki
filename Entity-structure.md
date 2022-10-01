@@ -1,0 +1,1 @@
+The root entity of this application is the season. It is a container for all other entities that hold information relevant to a season. Those might be kind of masterdata-style entities like Club, but also entities that contain result data like Match or Game.
