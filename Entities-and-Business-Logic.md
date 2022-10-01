@@ -39,7 +39,7 @@ ParticipationEligibility : Long clubId 🔑
 ParticipationEligibility : String forename
 ParticipationEligibility : String surname
 ParticipationEligibility : Integer pkz
-ParticipationEligibility : Optional<Integer> dwz
+ParticipationEligibility : Optional :  <Integer> dwz
 ParticipationEligibility --|> Season
 ParticipationEligibility --|> Club
 class Team
