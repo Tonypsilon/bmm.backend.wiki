@@ -11,6 +11,7 @@ ZEROORMANY }o--|{ ONEORMANY: test
 
 ```mermaid
 classDiagram
+direction BT
 class Season
 Season : Long id
 Season : String name
@@ -38,5 +39,5 @@ OrganizationMember: Long id
 OrganizationMember: Long clubId
 OrganizationMember: Organization organization
 OrganizationMember --|> Organization
-
+OrganizationMember --|> Club
 ```
