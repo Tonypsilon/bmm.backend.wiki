@@ -107,6 +107,8 @@ For better readibility and association to the above diagram, entities are writte
 
 The root entity of this application is the _Season_. It is a container for all other entities that hold information relevant to a _Season_. Other master-data style entities are _Club_ and _ParticipationEligibility_, those are imported and not created within the business logic of this application.
 
+For all the entities, the goal is that the naming of the attribute is self explanatory.
+
 ## Season creation
 When a new _Season_ is created, then at first, a new _Season_ entity is created, starting in the Registration stage. _Clubs_ are already there and don't change often. 
 
