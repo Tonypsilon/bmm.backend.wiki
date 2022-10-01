@@ -39,7 +39,7 @@ ParticipationEligibility : Long clubId 🔑
 ParticipationEligibility : String forename
 ParticipationEligibility : String surname
 ParticipationEligibility : Integer pkz
-ParticipationEligibility : Optional :  <Integer> dwz
+ParticipationEligibility : Optional Integer dwz
 ParticipationEligibility --|> Season
 ParticipationEligibility --|> Club
 class Team
@@ -80,12 +80,12 @@ Match : Long 🆔
 Match : Long matchdayId 🔑
 Match : Long homeTeamId 🔑
 Match : Long awayTeamId 🔑
-Match : Optional<String> date
+Match : Optional String date
 Match : Integer homeTeamPoints
 Match : Integer awayTeamPoints
-Match : Optional<Integer> overruledHomeBoardHalfPoints
-Match : Optional<Integer> overruledAwayBoardHalfPoints
-Match : Optional<Long> refereeId 🔑
+Match : Optional Integer  overruledHomeBoardHalfPoints
+Match : Optional Integer  overruledAwayBoardHalfPoints
+Match : Optional Long  refereeId 🔑
 Match --|> Matchday
 Match --|> Team
 Match --|> Referee
@@ -95,10 +95,10 @@ Game : Long matchId 🔑
 Game : Integer boardNumber
 Game : Long homePlayerId 🔑
 Game : Long awayPlayerId 🔑
-Game : Optional<Result> playedResultHome
-Game : Optional<Result> playedResultAway
-Game : Optional<Result> overruledResultHome
-Game : Optional<Result> overruledResultAway
+Game : Optional Result playedResultHome
+Game : Optional Result playedResultAway
+Game : Optional Result overruledResultHome
+Game : Optional Result overruledResultAway
 Game --|> Match
 Game --|> Participant
 ```
