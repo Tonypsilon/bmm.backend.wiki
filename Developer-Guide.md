@@ -11,6 +11,9 @@ There is no tool that is absolutely needed to develop new functionality within t
 * Either a respective plugin for your IDE or a standalone SQL client like DBeaver
 * A MariaDB instance to start the application locally or to run tests that require a database connection. Consider a containerized version.
 
+When you checked out the code, there are files called `database.properties.template`, `cors.properties.template` and `testdatabase.properties.template`.
+Create copies of them, remove the `.template` ending and enter your real values. Those files are part of .gitignore to prevent developers from accidentally committing credentials.
+
 ## Architecture
 
 This project uses a mainly a microservice architecture, although the (small) components themselves are designed based on a layered architecture, trying to combine both styles to achieve the positives of both of them. Because this project is rather small, all the components are deployed as a single deployment unit. See [this link](https://www.oreilly.com/library/view/software-architecture-patterns/9781491971437/ch01.html) for a general introduction regarding layered architecture and [this link](https://www.oreilly.com/library/view/software-architecture-patterns/9781491971437/ch04.html#idm46407727601216) for a general introduction regarding microservice architecture.
