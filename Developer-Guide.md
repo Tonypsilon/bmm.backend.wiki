@@ -21,8 +21,19 @@ This is represented one to one via the package names of the classes (de.tonypsil
 
 ## Technologies
 
-This application uses Java 17 (Eclipse Adoptium), the "Spring Stack" (Spring Boot with the starters "web", "security", "data jpa", "test" and "security test"), guava for certain data types, jackson datatypes for guava for serializing these data types as JSON, MariaDB as database technology (h2 is supported for tests), liquibase as database migration tool and commons validator for validation (for example, of e-mail addresses).
+This application uses 
+* Java 17 (Eclipse Adoptium)
+* the "Spring Stack" (Spring 6, Spring Boot 3.0, with the starters "web", "security", "data jpa", "test" and "security test")
+* Google Guava for certain data types
+* Jackson datatypes for guava for (de-) serializing these data types as JSON
+* MariaDB as database technology (h2 is supported for tests)
+* Liquibase as database migration tool
+* commons validator for validation (for example, of e-mail addresses).
+
+The specific versions can be found in the [pom.xml](https://github.com/Tonypsilon/bmm.backend/blob/main/pom.xml)
 
 ## Rules
 
-The main business logic is part of the service layer. Each entity has a dedicated data access service, which is counted towards the service layer.
+The main business logic is part of the service layer. 
+Each entity is represented by an entity class as well as a Spring Data Repository interface dedicated to this entity.
+Moreover, each entity has a dedicated data access service, which is counted towards the service layer. It ensures data consistency. This is the only service that may use the repository of the entity. For now, foreign keys between different components are not used.
