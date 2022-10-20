@@ -46,7 +46,9 @@ class Team
 Team : Long 🆔
 Team : Long organizationId 🔑
 Team : Integer number
+Team : Optional Long divisionId 🔑
 Team --|> Organization
+Team --|> Division
 class TeamCaptain
 TeamCaptain : Long 🆔
 TeamCaptain : Long teamId 🔑
