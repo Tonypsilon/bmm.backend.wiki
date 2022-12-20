@@ -26,7 +26,7 @@ This is represented one to one via the package names of the classes (de.tonypsil
 
 This application uses 
 * Java 17 (Eclipse Adoptium)
-* the "Spring Stack" (Spring 6, Spring Boot 3.0, with the starters "web", "security", "data jpa", "test" and "security test")
+* the "Spring Stack" (Spring, Spring Boot, with the starters "web", "security", "data jpa", "test" and "security test")
 * Google Guava for certain data types
 * Jackson datatypes for guava for (de-) serializing these data types as JSON
 * MariaDB as database technology (h2 is supported for tests)
