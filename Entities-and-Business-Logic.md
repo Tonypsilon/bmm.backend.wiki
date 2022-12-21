@@ -95,8 +95,8 @@ class Game
 Game : Long 🆔
 Game : Long matchId 🔑
 Game : Integer boardNumber
-Game : Long homePlayerId 🔑
-Game : Long awayPlayerId 🔑
+Game : Long homeParticipantId 🔑
+Game : Long awayParticipantId 🔑
 Game : Optional Result playedResultHome
 Game : Optional Result playedResultAway
 Game : Optional Result overruledResultHome
@@ -119,3 +119,32 @@ _ParticipationEligibilites_ are imported from the DWZ database of the chess fede
 
 ### Preparation stage
 Once the registration deadline arrives, the season is moved to stage Preparation by the SeasonAdmin. Now, the SeaonAdmin has an overview of the number of teams that applied for the season. Divisions are created in this stage and the Teams are allocated to them. With this information, additionally given the dates of the rounds, Matchdays are generated as well as their matches (either via "standard" pairing table or with "first round moved as last round"). 
+
+
+# Business logic
+
+This paragraph describes the necessary preconditions for creating business objects as well as the creation process on server side. Note that the entities / business objects are not necessarily mapped 1:1 to the API endpoints. For some usecases, entities will be aggregated to function as a resource.
+
+## Club
+
+## Season
+
+## Division
+
+## Organization, OrganizationMember
+
+## ParticipationEligibility
+
+## Team
+
+## Participant
+
+## TeamCaptain
+
+## Referee
+
+## Matchday
+
+## Match
+
+## Game
