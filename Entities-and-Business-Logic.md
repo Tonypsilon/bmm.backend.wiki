@@ -142,7 +142,7 @@ This paragraph describes the necessary preconditions for creating business objec
 ### Update
 * Only the stage of the season may change.
 * The stage transition must be valid.  
-`    // Valid season stage changes:`  
+    `// Valid season stage changes:`  
     `//       ------------------------------------------------> ARCHIVED`  
     `//      /               /            /           /`  
     `// REGISTRATION <-> PREPARATION -> RUNNING -> COMPLETED -> ARCHIVED`  
