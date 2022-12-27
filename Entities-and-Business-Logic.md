@@ -127,11 +127,29 @@ This paragraph describes the necessary preconditions for creating business objec
 
 ## Club
 
+### Create
+
+### Update
+
+### Delete
+
 ## Season
 
 ### Create
 * The name of the season must be given and it must not be blank.
 * There must not exist a season with the same name yet.
+
+### Update
+* Only the stage of the season may change.
+* The stage transition must be valid.  
+`    // Valid season stage changes:`  
+    `//       ------------------------------------------------> ARCHIVED`  
+    `//      /               /            /           /`  
+    `// REGISTRATION <-> PREPARATION -> RUNNING -> COMPLETED -> ARCHIVED`  
+
+### Delete
+* Currently, the deletion of a season is not implemented and could only be done manually via DB manipulation.
+* A season can always be moved to the `ARCHIVED` state however, which is sufficient.
 
 ## Division
 
