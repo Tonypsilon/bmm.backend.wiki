@@ -129,6 +129,10 @@ This paragraph describes the necessary preconditions for creating business objec
 
 ## Season
 
+### Create
+* The name of the season must be given and it must not be blank.
+* There must not exist a season with the same name yet.
+
 ## Division
 
 ## Organization, OrganizationMember
