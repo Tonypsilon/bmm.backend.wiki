@@ -153,20 +153,80 @@ This paragraph describes the necessary preconditions for creating business objec
 
 ## Division
 
+### Create
+
+### Update
+
+### Delete
+
 ## Organization, OrganizationMember
+
+### Create
+
+### Update
+
+### Delete
 
 ## ParticipationEligibility
 
+### Create
+
+### Update
+
+### Delete
+
 ## Team
+
+### Create
+
+### Update
+
+### Delete
 
 ## Participant
 
+### Create
+
+### Update
+
+### Delete
+
 ## TeamCaptain
+
+### Create
+
+### Update
+
+### Delete
 
 ## Referee
 
+### Create
+
+### Update
+
+### Delete
+
 ## Matchday
+
+### Create
+
+### Update
+
+### Delete
 
 ## Match
 
+### Create
+
+### Update
+
+### Delete
+
 ## Game
+
+### Create
+
+### Update
+
+### Delete
