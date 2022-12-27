@@ -128,10 +128,16 @@ This paragraph describes the necessary preconditions for creating business objec
 ## Club
 
 ### Create
+* The name of the club must be given and it must not be blank.
+* There must not exist a club with the same name yet.
+* The ZPS of the club must be given.
+* There must not exist a club with the same ZPS yet.
 
 ### Update
+* Only the name and the active status of a club may change.
 
 ### Delete
+* The service provides a deletion method. However, club deletion is not intended until a process is implemented that verifies that no inconsistent data is left over.
 
 ## Season
 
@@ -154,10 +160,18 @@ This paragraph describes the necessary preconditions for creating business objec
 ## Division
 
 ### Create
+* The name of the division must be given and it must not be blank.
+* The ID of the related season must be given.
+* A season with this ID must exist.
+* The stage of this season must be `PREPARATION`.
+* There must not exist a division with the same name and same related season yet.
+* The number of boards must be given and it must be a positive integer.
 
 ### Update
+* Currently, there is no update use case for divisions.
 
 ### Delete
+* Currently, deletion of divisions is not supported. On deletion, it must be checked that no depending data is left in an inconsistent state.
 
 ## Organization, OrganizationMember
 
