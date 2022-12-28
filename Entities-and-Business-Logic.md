@@ -166,6 +166,7 @@ This paragraph describes the necessary preconditions for creating business objec
 * The stage of this season must be `PREPARATION`.
 * There must not exist a division with the same name and same related season yet.
 * The number of boards must be given and it must be a positive integer.
+* The level must be given and it must be a positive integer.
 
 ### Update
 * Currently, there is no update use case for divisions.
@@ -176,10 +177,19 @@ This paragraph describes the necessary preconditions for creating business objec
 ## Organization, OrganizationMember
 
 ### Create
+* The name of the organization must be given and it must not be empty.
+* The ID of the related season must be given.
+* A season with this ID must exist.
+* The stage of this season must be `REGISTRATION`
+* A set of club ID's must be given, which must be non-empty.
+* All of the given clubs must exist.
+* None of the given clubs must already be part of an organization for the related season.
 
 ### Update
+There is no update use case in place.
 
 ### Delete
+There is no deletion use case implemented yet. Deletion must be done manually via SQL. It must be ensured that no inconsistent related data is left over.
 
 ## ParticipationEligibility
 
