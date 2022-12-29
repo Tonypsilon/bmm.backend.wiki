@@ -185,6 +185,8 @@ This paragraph describes the necessary preconditions for creating business objec
 * All of the given clubs must exist.
 * None of the given clubs must already be part of an organization for the related season.
 
+An organization member will be created for each given club id and it will be linked to the newly created organization.
+
 ### Update
 There is no update use case in place.
 
@@ -192,6 +194,9 @@ There is no update use case in place.
 There is no deletion use case implemented yet. Deletion must be done manually via SQL. It must be ensured that no inconsistent related data is left over.
 
 ## ParticipationEligibility
+* The ID of the related season must be given.
+* A season with this ID must exist.
+* The stage of this season must be `REGISTRATION`
 
 ### Create
 
