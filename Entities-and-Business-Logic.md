@@ -88,6 +88,7 @@ Match : Integer awayTeamPoints
 Match : Optional Integer  overruledHomeBoardHalfPoints
 Match : Optional Integer  overruledAwayBoardHalfPoints
 Match : Optional Long  refereeId 🔑
+Match : Boolean editable
 Match --|> Matchday
 Match --|> Team
 Match --|> Referee
